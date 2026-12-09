@@ -9,3 +9,11 @@ __pycache__/
 cdk.out/
 .aws/
 **/credentials
+node_modules/
+web/dist/
+
+# Account-specific deployment files: they contain AWS account, Cognito and resource identifiers
+setup.log
+AgentCoreProject/agentcore/agentcore.json
+AgentCoreProject/agentcore/aws-targets.json
+AgentCoreProject/agentcore/.cli/
